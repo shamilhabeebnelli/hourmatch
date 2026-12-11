@@ -1,0 +1,14 @@
+{
+  "name": "hourmatch",
+  "version": "1.0.0",
+  "description": "find the hours when everyone can meet, across time zones",
+  "main": "index.js",
+  "bin": { "hourmatch": "./index.js" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["timezone", "meetings", "scheduling", "cli"],
+  "author": "Shamil Habeeb Nelli",
+  "license": "GPL-3.0-or-later",
+  "engines": { "node": ">=18" }
+}
